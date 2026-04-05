@@ -1,0 +1,36 @@
+# node modules
+node_modules/
+
+# env files (مهم بزاف ⚠️)
+.env
+
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# build folders
+dist/
+build/
+
+# uploads (الصور لي كتطلع)
+uploads/
+
+# coverage
+coverage/
+
+# vscode
+.vscode/
+
+# temporary files
+tmp/
+temp/
+
+# package lock optional (اختياري)
+# package-lock.json
